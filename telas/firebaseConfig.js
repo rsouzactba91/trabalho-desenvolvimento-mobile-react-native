@@ -7,7 +7,7 @@ const firebaseConfig = {
   authDomain: "desenvolvimento-mobile-a4e8b.firebaseapp.com",
   databaseURL: "https://desenvolvimento-mobile-a4e8b-default-rtdb.firebaseio.com",
   projectId: "desenvolvimento-mobile-a4e8b",
-  storageBucket: "desenvolvimento-mobile-a4e8b.firebasestorage.app", // ✅ seu bucket real
+  storageBucket: "desenvolvimento-mobile-a4e8b.firebasestorage.app", 
   messagingSenderId: "536433914813",
   appId: "1:536433914813:web:481172aba6362d8cca58d4"
 };
